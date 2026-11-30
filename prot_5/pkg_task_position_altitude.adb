@@ -5,7 +5,7 @@ with Pkg_PO_Position; use Pkg_PO_Position;
 with Pkg_PO_Evading_State; use Pkg_PO_Evading_State;
 with Pkg_PO_Status_Record; use Pkg_PO_Status_Record;
 with Pkg_PO_Speed_Altitude; use Pkg_PO_Speed_Altitude;
-
+with pkg_po_mode; use pkg_po_mode;
 
 Package body Pkg_Task_Position_Altitude is 
    Task body Task_Position_Altitude is
@@ -16,7 +16,7 @@ Package body Pkg_Task_Position_Altitude is
       Aircraft_Roll: Roll_Samples_Type;
         
       Current_A: Altitude_Samples_Type := 8000;
-        
+   Current_Plane_Mode : Plane_mode;
       Siguiente_Instante : Time;
       Intervalo : Time_Span := Milliseconds (200);
         
@@ -24,7 +24,7 @@ Package body Pkg_Task_Position_Altitude is
       Siguiente_Instante := Big_Bang + Intervalo;
     	loop
     	    Start_Activity ("Task_Position_Altitude launched");
-
+	    Current_Plane_Mode := PO_mode.Read_Protected_Mode;
             -- mantener la lectura de los sensores y acciones que no tengan que ver con pitch y roll
 
             -- Lee Joystick del piloto
@@ -59,39 +59,33 @@ Package body Pkg_Task_Position_Altitude is
                     Target_Roll := 0;
                 end if;
 
-                -- Limites de cabeceo y nivelacion por altitud
-                if (Target_Pitch > 0 and Current_A >= 10000) then
-                    Target_Pitch := 0;
-                elsif (Target_Pitch > 30) then
-                    Target_Pitch := 30;
-                elsif (Target_Pitch < 0 and Current_A <= 2000) then
-                    Target_Pitch := 0;
-                elsif (Target_Pitch < -30) then
-                    Target_Pitch := -30;
-                end if;
+		if Current_Plane_Mode = Automatic then
+                	-- Limites de cabeceo y nivelacion por altitud
+                	if (Target_Pitch > 0 and Current_A >= 10000) then
+                    		Target_Pitch := 0;
+                	elsif (Target_Pitch > 30) then
+                    		Target_Pitch := 30;
+                	elsif (Target_Pitch < 0 and Current_A <= 2000) then
+                    		Target_Pitch := 0;
+                	elsif (Target_Pitch < -30) then
+                   	 	Target_Pitch := -30;
+                	end if;
+	    	end if;
 
                 -- Limites de alabeo y aviso
-                if Target_Roll > 35 then
+                if Target_Roll > 35 or Target_Roll < -35 then
                     -- Mandar el aviso de alabeo alto
                     PO_Status_Record.Update_Warning_Roll_High(True);
-                    if Target_Roll > 45 then
-                        Target_Roll := 45;
-                    end if;
+                    if Current_Plane_Mode = Automatic then
+		    	if Target_Roll > 45 then
+                        	Target_Roll := 45;
+			else if Target_Roll < -45 then
+				Target_Roll := -45;
+			end if;
+		    end if;
                 else 
                     -- Quitar el aviso de alabeo alto
                     PO_Status_Record.Update_Warning_roll_High(False);
-                end if;
-
-                if Target_Roll < -35 then
-                    -- Mandar el aviso de alabeo bajo
-                    PO_Status_Record.Update_Warning_Roll_Low(True);
-                    if Target_Roll < -45 then
-                        Target_Roll := -45;
-                    end if;
-                else 
-                    -- Quitar el aviso de alabeo bajo
-                    PO_Status_Record.Update_Warning_roll_Low(False);
-
                 end if;
 
                 -- Actualizar posicion
