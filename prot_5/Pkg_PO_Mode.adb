@@ -1,4 +1,4 @@
-package body PO_Mode is
+package body Pkg_PO_Mode is
 
     protected body PO_Mode is
 
@@ -18,4 +18,4 @@ package body PO_Mode is
 
     end PO_Mode;
 
-end PO_Mode;
+end Pkg_PO_Mode;

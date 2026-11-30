@@ -4,7 +4,7 @@ with devicesFSS_V1; use devicesFSS_V1;
 with Pkg_PO_Position; use Pkg_PO_Position;
 with Pkg_PO_Speed_Altitude; use Pkg_PO_Speed_Altitude;
 with Pkg_PO_Status_Record; use Pkg_PO_Status_Record;
-with PO_mode; use PO_mode;
+with Pkg_PO_Mode; use Pkg_PO_Mode;
 
 package body Pkg_Task_Speed is
    task body Task_Speed is
@@ -25,7 +25,7 @@ package body Pkg_Task_Speed is
       Siguiente_Instante := Clock + Intervalo;
       loop
          Start_Activity ("Task_Speed launched");
-	 Current_plane_mode := PO_mode.Read_Mode_Protected;
+	 Current_plane_mode := Pkg_PO_Mode.Read_Mode_Protected;
          Read_Power (Current_Power);
 
          Current_Pitch := PO_Position.Read_Pitch_Protected;
@@ -58,7 +58,7 @@ package body Pkg_Task_Speed is
 	    end if; 
          elsif Target_Speed >= 1000 then
             Light_2 (On);
-	    if (Plane_mode = Automatic and Target_speed < 1000) then
+	    if (Current_plane_mode = Automatic and Target_speed < 1000) then
 		Target_speed := 1000;
 	    end if;
 	 else 

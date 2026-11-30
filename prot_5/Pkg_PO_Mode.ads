@@ -1,4 +1,4 @@
-package PO_Mode is
+package Pkg_PO_Mode is
 
     type Plane_Mode is (Automatic, Manual);
 
@@ -9,6 +9,6 @@ package PO_Mode is
         function  Read_Mode_Protected return Plane_Mode;
     private
         Current_Mode : Plane_Mode := Automatic;
-    end PO_Mode;
-
 end PO_Mode;
+
+end Pkg_PO_Mode;
