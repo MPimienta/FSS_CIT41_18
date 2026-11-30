@@ -79,7 +79,7 @@ Package body Pkg_Task_Position_Altitude is
                     if Current_Plane_Mode = Automatic then
 		    	if Target_Roll > 45 then
                         	Target_Roll := 45;
-			else if Target_Roll < -45 then
+			elsif Target_Roll < -45 then
 				Target_Roll := -45;
 			end if;
 		    end if;
@@ -96,7 +96,7 @@ Package body Pkg_Task_Position_Altitude is
                 Set_Aircraft_Roll (Target_Roll);
                        
             
-
+		
             end if; -- no hacer nada si el avión está evadiendo pero mantener las acciones que no influyen en la evasión
 
             Aircraft_Pitch := Read_Pitch;       -- lee la posición pitch de la aeronave
