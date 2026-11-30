@@ -25,7 +25,7 @@ package body Pkg_Task_Speed is
       Siguiente_Instante := Clock + Intervalo;
       loop
          Start_Activity ("Task_Speed launched");
-	 Current_plane_mode := Pkg_PO_Mode.Read_Mode_Protected;
+	 Current_plane_mode := PO_Mode.Read_Mode_Protected;
          Read_Power (Current_Power);
 
          Current_Pitch := PO_Position.Read_Pitch_Protected;
