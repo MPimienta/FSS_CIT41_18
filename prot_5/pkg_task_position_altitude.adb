@@ -24,7 +24,7 @@ Package body Pkg_Task_Position_Altitude is
       Siguiente_Instante := Big_Bang + Intervalo;
     	loop
     	    Start_Activity ("Task_Position_Altitude launched");
-	    Current_Plane_Mode := PO_mode.Read_Protected_Mode;
+	    Current_Plane_Mode := PO_mode.Read_Mode_Protected;
             -- mantener la lectura de los sensores y acciones que no tengan que ver con pitch y roll
 
             -- Lee Joystick del piloto
