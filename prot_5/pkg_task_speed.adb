@@ -4,7 +4,7 @@ with devicesFSS_V1; use devicesFSS_V1;
 with Pkg_PO_Position; use Pkg_PO_Position;
 with Pkg_PO_Speed_Altitude; use Pkg_PO_Speed_Altitude;
 with Pkg_PO_Status_Record; use Pkg_PO_Status_Record;
-with PO_mode;
+with PO_mode; use PO_mode;
 
 package body Pkg_Task_Speed is
    task body Task_Speed is
