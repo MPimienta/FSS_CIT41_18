@@ -18,13 +18,22 @@ package body Pkg_Task_Speed is
       Target_Speed  : Integer;
       Final_Speed   : Speed_Samples_Type;
       Current_plane_mode    : Plane_mode;
-	
+      
+      -- Variables para cálculo de tiempo
+      Inicio_CPU : Time;
+      Fin_CPU : Time;
+      Tiempo_CPU : Ada.Real_Time.Time_Span;
+
       Siguiente_Instante : Time;
       Intervalo : Time_Span := Milliseconds (300);
    begin
       Siguiente_Instante := Clock + Intervalo;
       loop
          Start_Activity ("Task_Speed launched");
+         
+         -- Inicio de la tarea
+         inicio_CPU := CLock;
+         
 	 Current_plane_mode := PO_Mode.Read_Mode_Protected;
          Read_Power (Current_Power);
 
@@ -75,6 +84,12 @@ package body Pkg_Task_Speed is
          PO_Status_Record.Update_Pilot_Power_Status(Current_Power);
          -- PO_Status_Record.Update_Pitch_Status(Current_Pitch);
          -- PO_Status_Record.Update_Roll_Status(Current_Roll);
+         
+         -- Fin de la tarea
+         Fin_CPU := CLock;
+         Tiempo_CPU := Fin_CPU - Inicio_CPU;
+         Print_a_String("Speed transcurrido (ms): ");
+         Print_an_Integer(Integer(To_Duration(Tiempo_CPU) * 1000));
 
          Finish_Activity ("Task_Speed Ended");
          delay until Siguiente_Instante;
