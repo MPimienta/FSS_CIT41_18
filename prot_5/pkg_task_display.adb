@@ -9,6 +9,11 @@ package body Pkg_Task_Display is
         Siguiente_Instante : Time;
         Intervalo          : Time_Span := Milliseconds (1000);
         Current_Data    : System_Snapshot;
+        
+        -- Variables para cálculo de tiempo
+        Inicio_CPU : Time;
+        Fin_CPU : Time;
+        Tiempo_CPU : Ada.Real_Time.Time_Span;
     begin
         Siguiente_Instante := Big_Bang + Intervalo;
 
@@ -35,7 +40,13 @@ package body Pkg_Task_Display is
                 Display_Message("Angulo alabeo inferior a -35 grados");
             end if;
 
-         Finish_Activity ("Task Display Ended");
+            -- Fin de la tarea
+            Fin_CPU := CLock;
+            Tiempo_CPU := Fin_CPU - Inicio_CPU;
+            Print_a_String("Display transcurrido (ms): ");
+            Print_an_Integer(Integer(To_Duration(Tiempo_CPU) * 1000));
+            
+            Finish_Activity ("Task Display Ended");
 
          delay until Siguiente_Instante;
          Siguiente_Instante := Siguiente_Instante + Intervalo;
