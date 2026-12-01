@@ -1,4 +1,5 @@
 with Ada.Real_Time; use Ada.Real_Time;
+with Ada.Text_IO; use Ada.Text_IO;
 with Tools; use Tools;
 with devicesFSS_V1; use devicesFSS_V1;
 with Pkg_PO_Position; use Pkg_PO_Position;
@@ -19,12 +20,15 @@ Package body Pkg_Task_Position_Altitude is
         
       Siguiente_Instante : Time;
       Intervalo : Time_Span := Milliseconds (200);
+
+      -- Para la medicion de Time Requirements
+      Inicio, Fin : Time;
+      Maximo 	  : Time_Span := Time_Span_Zero;
         
     begin
       Siguiente_Instante := Big_Bang + Intervalo;
     	loop
-    	    Start_Activity ("Task_Position_Altitude launched");
-
+    	    Inicio := Clock;
             -- mantener la lectura de los sensores y acciones que no tengan que ver con pitch y roll
 
             -- Lee Joystick del piloto
@@ -113,7 +117,12 @@ Package body Pkg_Task_Position_Altitude is
             PO_Status_Record.Update_Roll_Status(Aircraft_Roll);
             PO_Status_Record.Update_Joystick_Status(Current_J);
             
-            Finish_Activity ("Task_Position_Altitude Ended");   
+            Fin := Clock;
+	    if (Fin - Inicio) > Maximo then
+		    Maximo := Fin - Inicio;
+		    Put_Line ("PosAlt max (ms):" & Duration'Image (To_Duration (Maximo) * 1000));
+	    end if;
+
             delay until Siguiente_Instante;
             Siguiente_Instante := Siguiente_Instante + Intervalo;
         end loop;
