@@ -16,14 +16,23 @@ Package body Pkg_Task_Position_Altitude is
       Aircraft_Roll: Roll_Samples_Type;
         
       Current_A: Altitude_Samples_Type := 8000;
-   Current_Plane_Mode : Plane_mode;
+      Current_Plane_Mode : Plane_mode;
       Siguiente_Instante : Time;
       Intervalo : Time_Span := Milliseconds (200);
+      
+      -- Variables para cálculo de tiempo
+      Inicio_CPU : Time;
+      Fin_CPU : Time;
+      Tiempo_CPU : Ada.Real_Time.Time_Span;
         
     begin
       Siguiente_Instante := Big_Bang + Intervalo;
     	loop
     	    Start_Activity ("Task_Position_Altitude launched");
+    	    
+    	    -- Inicio de la tarea
+            Inicio_CPU := CLock;
+            
 	    Current_Plane_Mode := PO_mode.Read_Mode_Protected;
             -- mantener la lectura de los sensores y acciones que no tengan que ver con pitch y roll
 
@@ -106,6 +115,12 @@ Package body Pkg_Task_Position_Altitude is
             PO_Status_Record.Update_Pitch_Status(Aircraft_Pitch);
             PO_Status_Record.Update_Roll_Status(Aircraft_Roll);
             PO_Status_Record.Update_Joystick_Status(Current_J);
+            
+            -- Fin de la tarea
+            Fin_CPU := CLock;
+            Tiempo_CPU := Fin_CPU - Inicio_CPU;
+            Print_a_String("Display transcurrido (ms): ");
+            Print_an_Integer(Integer(To_Duration(Tiempo_CPU) * 1000));
             
             Finish_Activity ("Task_Position_Altitude Ended");   
             delay until Siguiente_Instante;

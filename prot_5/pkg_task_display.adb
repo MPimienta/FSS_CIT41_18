@@ -19,6 +19,9 @@ package body Pkg_Task_Display is
 
         loop
             Start_Activity ("Task Display launched");
+            
+            -- Inicio de la tarea
+            Inicio_CPU := CLock;
         
             -- Extraer todos los datos actuales del sistema
             Current_Data := PO_Status_Record.Read_All_Status;

@@ -32,7 +32,7 @@ package body Pkg_Task_Speed is
          Start_Activity ("Task_Speed launched");
          
          -- Inicio de la tarea
-         inicio_CPU := CLock;
+         Inicio_CPU := CLock;
          
 	 Current_plane_mode := PO_Mode.Read_Mode_Protected;
          Read_Power (Current_Power);

@@ -41,7 +41,8 @@ package body Pkg_Task_Collision is
             Start_Activity ("Task Collision launched");
             
             -- Inicio de la tarea
-            inicio_CPU := CLock;
+            Inicio_CPU := CLock;
+            
             Current_Plane_Mode := PO_mode.Read_Mode_Protected;
             -- 1. Si estamos en plena evasión contamos el tiempo (3 segundos = 12 ciclos de 250ms)
             if PO_Evading_State.Read_Evading_State then
