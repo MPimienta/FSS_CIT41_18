@@ -17,13 +17,13 @@ package body task_Mode is
             Start_Activity ("Task_Mode launched");
             
             -- Inicio de la tarea
-            Inicio_CPU := CLock;
+            Inicio_CPU := Clock;
 
             -- Alterna entre automatico y manual
             PO_Mode.Change_Mode_Protected;
             
             -- Fin de la tarea
-            Fin_CPU := CLock;
+            Fin_CPU := Clock;
             Tiempo_CPU := Fin_CPU - Inicio_CPU;
             Print_a_String("Display transcurrido (ms): ");
             Print_an_Integer(Integer(To_Duration(Tiempo_CPU) * 1000));

@@ -41,7 +41,7 @@ package body Pkg_Task_Collision is
             Start_Activity ("Task Collision launched");
             
             -- Inicio de la tarea
-            Inicio_CPU := CLock;
+            Inicio_CPU := Clock;
             
             Current_Plane_Mode := PO_mode.Read_Mode_Protected;
             -- 1. Si estamos en plena evasión contamos el tiempo (3 segundos = 12 ciclos de 250ms)
@@ -93,7 +93,7 @@ package body Pkg_Task_Collision is
             end if;
          
             -- Fin de la tarea
-            Fin_CPU := CLock;
+            Fin_CPU := Clock;
             Tiempo_CPU := Fin_CPU - Inicio_CPU;
             Print_a_String("Collision transcurrido (ms): ");
             Print_an_Integer(Integer(To_Duration(Tiempo_CPU) * 1000));

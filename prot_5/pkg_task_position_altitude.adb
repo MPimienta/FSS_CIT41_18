@@ -31,7 +31,7 @@ Package body Pkg_Task_Position_Altitude is
     	    Start_Activity ("Task_Position_Altitude launched");
     	    
     	    -- Inicio de la tarea
-            Inicio_CPU := CLock;
+            Inicio_CPU := Clock;
             
 	    Current_Plane_Mode := PO_mode.Read_Mode_Protected;
             -- mantener la lectura de los sensores y acciones que no tengan que ver con pitch y roll
@@ -117,7 +117,7 @@ Package body Pkg_Task_Position_Altitude is
             PO_Status_Record.Update_Joystick_Status(Current_J);
             
             -- Fin de la tarea
-            Fin_CPU := CLock;
+            Fin_CPU := Clock;
             Tiempo_CPU := Fin_CPU - Inicio_CPU;
             Print_a_String("Display transcurrido (ms): ");
             Print_an_Integer(Integer(To_Duration(Tiempo_CPU) * 1000));

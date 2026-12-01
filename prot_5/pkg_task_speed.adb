@@ -32,7 +32,7 @@ package body Pkg_Task_Speed is
          Start_Activity ("Task_Speed launched");
          
          -- Inicio de la tarea
-         Inicio_CPU := CLock;
+         Inicio_CPU := Clock;
          
 	 Current_plane_mode := PO_Mode.Read_Mode_Protected;
          Read_Power (Current_Power);
@@ -86,7 +86,7 @@ package body Pkg_Task_Speed is
          -- PO_Status_Record.Update_Roll_Status(Current_Roll);
          
          -- Fin de la tarea
-         Fin_CPU := CLock;
+         Fin_CPU := Clock;
          Tiempo_CPU := Fin_CPU - Inicio_CPU;
          Print_a_String("Speed transcurrido (ms): ");
          Print_an_Integer(Integer(To_Duration(Tiempo_CPU) * 1000));
