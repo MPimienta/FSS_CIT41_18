@@ -22,7 +22,7 @@ package body Pkg_Task_Speed is
       Siguiente_Instante : Time;
       Intervalo : Time_Span := Milliseconds (300);
    begin
-      Siguiente_Instante := Clock + Intervalo;
+      Siguiente_Instante := Intervalo + Big_Bang;
       loop
          Start_Activity ("Task_Speed launched");
 	 Current_plane_mode := PO_Mode.Read_Mode_Protected;
@@ -40,41 +40,42 @@ package body Pkg_Task_Speed is
 
          Base_Speed := (P * 12 + 5) / 10;
 
-         Extra_Speed := 0;
-         if Current_Pitch > 0 and Current_Roll /= 0 then
-            Extra_Speed := 200;
-         elsif Current_Pitch > 0 then
-            Extra_Speed := 150;
-         elsif Current_Roll /= 0 then
-            Extra_Speed := 100;
-         end if;
+         -- Solo añadir velocidad si mode is automatic 
+        if Current_plane_mode = Automatic then
+            Extra_Speed := 0;
+            if Current_Pitch > 0 and Current_Roll /= 0 then
+                Extra_Speed := 200;
+            elsif Current_Pitch > 0 then
+                Extra_Speed := 150;
+            elsif Current_Roll /= 0 then
+                Extra_Speed := 100;
+            end if;
 
-         Target_Speed := Base_Speed + Extra_Speed;
+            Target_Speed := Base_Speed + Extra_Speed;
+        end if;
 
-         if Target_Speed <= 300 then
-	    Light_2 (On);
-	    if (Current_plane_mode = Automatic and Target_speed < 300) then
-		Target_speed := 300;
-	    end if; 
-         elsif Target_Speed >= 1000 then
+        if Target_Speed <= 300 then
+	        Light_2 (On);
+	        if (Current_plane_mode = Automatic and Target_speed < 300) then
+		        Target_speed := 300;
+	        end if; 
+        elsif Target_Speed >= 1000 then
             Light_2 (On);
-	    if (Current_plane_mode = Automatic and Target_speed < 1000) then
-		Target_speed := 1000;
-	    end if;
-	 else 
-	    Light_2 (Off);
-         end if;
+	        if (Current_plane_mode = Automatic and Target_speed > 1000) then
+		        Target_speed := 1000;
+	        end if;
+	    else 
+	        Light_2 (Off);
+        end if;
 
          Final_Speed := Speed_Samples_Type (Target_Speed);
          PO_Speed.Update_Speed_Protected(Final_Speed);
 
          Set_Speed (Final_Speed);
 
-         -- Guardar Spped, Power, Pitch y Roll en el Record
+         -- Guardar Spped y Power el Record
          PO_Status_Record.Update_Speed_Status(Final_Speed);
          PO_Status_Record.Update_Pilot_Power_Status(Current_Power);
-         -- PO_Status_Record.Update_Pitch_Status(Current_Pitch);
-         -- PO_Status_Record.Update_Roll_Status(Current_Roll);
 
          Finish_Activity ("Task_Speed Ended");
          delay until Siguiente_Instante;

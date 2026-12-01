@@ -2,7 +2,7 @@ with Tools; use Tools;
 with Interrupt_Handler; use Interrupt_Handler;
 with Pkg_PO_Mode; use Pkg_PO_Mode;
 
-package body task_Mode is
+package body Pkg_Task_Mode is
 
     task body Task_Mode is
     begin
@@ -19,4 +19,4 @@ package body task_Mode is
         end loop;
     end Task_Mode;
 
-end task_mode;
+end Pkg_Task_Mode;

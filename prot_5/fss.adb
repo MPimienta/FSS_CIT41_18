@@ -23,11 +23,11 @@ with Pkg_Task_Position_Altitude;
 with Pkg_Task_Speed;
 with Pkg_Task_Display;
 with Pkg_Task_Collision;
-
+with Pkg_Task_Mode;
 -- NO ACTIVAR ESTE PAQUETE MIENTRAS NO SE TENGA PROGRAMADA LA INTERRUPCION
 -- Packages needed to generate button interrupts       
--- with Ada.Interrupts.Names;
--- with Button_Interrupt; use Button_Interrupt;
+with Ada.Interrupts.Names;
+with Button_Interrupt; use Button_Interrupt;
 
 package body fss is
 

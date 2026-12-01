@@ -17,7 +17,7 @@ package body Pkg_Task_Collision is
         Tiempo_Al_Obstaculo : Float;
         Ciclos_Evasion      : Integer := 0; -- Contador para medir los 3 segundos
       
-	Current_Plane_Mode  : Plane_mode;
+    	Current_Plane_Mode  : Plane_mode;
 
         Siguiente_Instante  : Time;
         Intervalo           : Time_Span := Milliseconds (250);
@@ -39,7 +39,7 @@ package body Pkg_Task_Collision is
             if PO_Evading_State.Read_Evading_State then
                 Ciclos_Evasion := Ciclos_Evasion + 1;
             
-                if Ciclos_Evasion >= 12 and Current_Plane_Mode = Manual then
+                if Ciclos_Evasion >= 12 or Current_Plane_Mode = Manual then
                     -- Fin de la maniobra: estabilizamos a 0 y devolvemos el control
                     PO_Position.Update_Roll_Protected(0);
                     Set_Aircraft_Roll(0);
@@ -67,16 +67,20 @@ package body Pkg_Task_Collision is
                         if Visibilidad < 500 or Piloto_Presente = 0 then
                             if Tiempo_Al_Obstaculo <= 15.0 then 
                                 Alarm (4);
-                            end if;
-                            if Tiempo_Al_Obstaculo <= 10.0 and Current_Plane_Mode = Automatic then 
-                                Iniciar_evasion(Ciclos_Evasion);
+                                if Tiempo_Al_Obstaculo < 10.0 and Current_Plane_Mode = Automatic then 
+                                    Iniciar_evasion(Ciclos_Evasion);
+                                end if;
+                            else
+                                Alarm(0);
                             end if;
                         else 
                             if Tiempo_Al_Obstaculo <= 10.0 then 
                                 Alarm (4);
-                            end if;
-                            if Tiempo_Al_Obstaculo <= 5.0 and Current_Plane_Mode = Automatic then 
-                                Iniciar_Evasion(Ciclos_Evasion);
+                                if Tiempo_Al_Obstaculo < 5.0 and Current_Plane_Mode = Automatic then
+                                    Iniciar_Evasion(Ciclos_Evasion);
+                                end if;
+                            else 
+                                Alarm (0);
                             end if;
                         end if;
                     end if;
