@@ -573,7 +573,7 @@ Linker script and memory map
                 0x02000000                RAM_START=0x2000000
                 0x02400000                RAM_END=(RAM_START+RAM_SIZE)
 
-.text           0x02000000    0x34cf0
+.text           0x02000000    0x34d00
  CREATE_OBJECT_SYMBOLS
                 0x02000000                text_start=.
  *(.text)
@@ -1854,677 +1854,677 @@ Linker script and memory map
  .rodata        0x02031af8       0x6c ./tools.o
  *fill*         0x02031b64        0x4
  .rodata        0x02031b68       0x88 ./pkg_task_speed.o
- .rodata        0x02031bf0       0xac ./pkg_task_position_altitude.o
- *fill*         0x02031c9c        0x4
- .rodata        0x02031ca0       0xec ./pkg_task_display.o
- *fill*         0x02031d8c        0x4
- .rodata        0x02031d90       0x9c ./pkg_task_collision.o
- *fill*         0x02031e2c        0x4
- .rodata        0x02031e30       0x1c ./fss.o
- .rodata        0x02031e4c        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(a-reatim.o)
- .rodata        0x02031e54        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(a-retide.o)
- *fill*         0x02031e5c        0x4
- .rodata        0x02031e60       0x24 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taprob.o)
- *fill*         0x02031e84        0x4
- .rodata        0x02031e88       0xd0 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taprop.o)
- .rodata        0x02031f58       0x50 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-tarest.o)
- .rodata        0x02031fa8      0x14a /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-tasdeb.o)
- *fill*         0x020320f2        0x2
- .rodata        0x020320f4      0x300 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taskin.o)
- .rodata        0x020323f4        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-interrupts.o)
- .rodata        0x020323fc        0x4 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-threads-queues.o)
- .rodata        0x02032400       0x7c /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-peripherals.o)
- *fill*         0x0203247c        0x4
- .rodata        0x02032480      0x184 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-except.o)
- *fill*         0x02032604        0x4
- .rodata        0x02032608        0xd /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-finali.o)
- *fill*         0x02032615        0x3
- .rodata        0x02032618      0x82c /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-nuelfu.o)
- *fill*         0x02032e44        0x4
- .rodata        0x02032e48       0x42 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-tags.o)
- *fill*         0x02032e8a        0x6
- .rodata        0x02032e90        0xd /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(g-except.o)
- *fill*         0x02032e9d        0x3
- .rodata        0x02032ea0       0xab /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(i-c.o)
- *fill*         0x02032f4b        0x5
- .rodata        0x02032f50       0x24 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-arit64.o)
- *fill*         0x02032f74        0x4
- .rodata        0x02032f78        0x5 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-exctab.o)
- *fill*         0x02032f7d        0x3
- .rodata        0x02032f80       0x40 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-exnflt.o)
- .rodata        0x02032fc0       0xd0 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-fatflt.o)
-                0x02032ff8                system__fat_flt__fat_float__r_neg_power
-                0x02032fc0                system__fat_flt__fat_float__log_power
-                0x02032fdc                system__fat_flt__fat_float__r_power
- .rodata        0x02033090       0x68 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-finimp.o)
- .rodata        0x020330f8       0x47 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-finroo.o)
- *fill*         0x0203313f        0x1
- .rodata        0x02033140        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-imgint.o)
- .rodata        0x02033148       0x58 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-imgrea.o)
- .rodata        0x020331a0        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-imguns.o)
- .rodata        0x020331a8       0xb8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-powtab.o)
-                0x020331a8                system__powten_table__powten
- .rodata        0x02033260       0x50 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-stache.o)
- .rodata        0x020332b0       0x70 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-stalib.o)
-                0x020332b0                system__standard_library__constraint_error_name
- .rodata        0x02033320      0x158 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-stratt.o)
- .rodata        0x02033478        0xb /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-cio.o)
- *fill*         0x02033483        0x5
- .rodata        0x02033488       0x77 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-raise.o)
- *fill*         0x020334ff        0x1
- .rodata        0x02033500       0x50 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-init.o)
- .rodata        0x02033550      0x188 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-fatllf.o)
-                0x02033550                system__fat_llf__fat_long_long_float__log_power
-                0x02033570                system__fat_llf__fat_long_long_float__r_power
-                0x020335a8                system__fat_llf__fat_long_long_float__r_neg_power
- .rodata        0x020336d8        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-imgllu.o)
- .rodata        0x020336e0       0x35 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-adaint.o)
- *fill*         0x02033715        0x3
- .rodata        0x02033718       0xd0 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_atan.o)
- .rodata        0x020337e8       0x30 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_tanh.o)
- .rodata        0x02033818       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_acos.o)
- .rodata        0x02033828       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_asin.o)
- .rodata        0x02033838       0x28 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_exp.o)
- .rodata        0x02033860       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_log.o)
- .rodata        0x02033870       0x18 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_pow.o)
- .rodata        0x02033888       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_sqrt.o)
- .rodata        0x02033898       0xf0 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_acos.o)
- .rodata        0x02033988       0xf8 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_asin.o)
- .rodata        0x02033a80       0xf8 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_exp.o)
- .rodata        0x02033b78       0xd8 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_log.o)
- .rodata        0x02033c50      0x208 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_pow.o)
- .rodata        0x02033e58      0x228 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_rem_pio2.o)
- .rodata        0x02034080       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_sqrt.o)
- .rodata        0x02034090       0x80 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(k_cos.o)
- .rodata        0x02034110       0xa0 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(k_rem_pio2.o)
- .rodata        0x020341b0       0x70 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(k_sin.o)
- .rodata        0x02034220       0xa8 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(k_tan.o)
- .rodata        0x020342c8      0x110 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_expm1.o)
- .rodata        0x020343d8       0x18 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_floor.o)
- .rodata        0x020343f0        0x8 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_infconst.o)
-                0x020343f0                __infinity
- .rodata        0x020343f8        0x4 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_lib_ver.o)
-                0x020343f8                __fdlib_version
- *fill*         0x020343fc        0x4
- .rodata        0x02034400       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_rint.o)
- .rodata        0x02034410       0x38 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_scalbn.o)
- .rodata        0x02034448      0x100 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_divdi3.o)
- .rodata        0x02034548        0x4 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_fixsfdi.o)
- *fill*         0x0203454c        0x4
- .rodata        0x02034550       0x18 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_fixunsdfdi.o)
- .rodata        0x02034568       0x18 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_fixunssfdi.o)
- .rodata        0x02034580       0x10 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_floatdidf.o)
- .rodata        0x02034590       0x10 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_floatdisf.o)
- .rodata        0x020345a0      0x100 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_udivdi3.o)
- .rodata        0x020346a0      0x100 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_umoddi3.o)
- .rodata        0x020347a0        0xb /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(frame.o)
- *fill*         0x020347ab        0x5
- .rodata        0x020347b0        0x2 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(impure.o)
- *fill*         0x020347b2        0x2
- .rodata        0x020347b4       0x68 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(lcltime_r.o)
- *fill*         0x0203481c        0x4
- .rodata        0x02034820       0xa8 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(vfprintf.o)
- .rodata        0x020348c8       0x22 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(vfscanf.o)
- *fill*         0x020348ea        0x6
- .rodata        0x020348f0      0x101 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(ctype_.o)
-                0x020348f0                _ctype_
- *fill*         0x020349f1        0x7
- .rodata        0x020349f8       0x78 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(dtoa.o)
- .rodata        0x02034a70       0x42 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(locale.o)
- *fill*         0x02034ab2        0x6
- .rodata        0x02034ab8      0x138 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(mprec.o)
-                0x02034bb8                __mprec_tinytens
-                0x02034ac8                __mprec_tens
-                0x02034b90                __mprec_bigtens
- .rodata        0x02034bf0       0x48 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(strtod.o)
- .rodata        0x02034c38       0xb1 /usr/local/openravenscar/sparc-ork-elf/lib/libork.a(ada_exceptions.o)
- *fill*         0x02034ce9        0x7
-                0x02034cf0                .=ALIGN(0x10)
-                0x02034cf0                text_end=.
+ .rodata        0x02031bf0       0xb4 ./pkg_task_position_altitude.o
+ *fill*         0x02031ca4        0x4
+ .rodata        0x02031ca8       0xec ./pkg_task_display.o
+ *fill*         0x02031d94        0x4
+ .rodata        0x02031d98       0x9c ./pkg_task_collision.o
+ *fill*         0x02031e34        0x4
+ .rodata        0x02031e38       0x1c ./fss.o
+ .rodata        0x02031e54        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(a-reatim.o)
+ .rodata        0x02031e5c        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(a-retide.o)
+ *fill*         0x02031e64        0x4
+ .rodata        0x02031e68       0x24 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taprob.o)
+ *fill*         0x02031e8c        0x4
+ .rodata        0x02031e90       0xd0 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taprop.o)
+ .rodata        0x02031f60       0x50 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-tarest.o)
+ .rodata        0x02031fb0      0x14a /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-tasdeb.o)
+ *fill*         0x020320fa        0x2
+ .rodata        0x020320fc      0x300 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taskin.o)
+ .rodata        0x020323fc        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-interrupts.o)
+ .rodata        0x02032404        0x4 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-threads-queues.o)
+ .rodata        0x02032408       0x7c /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-peripherals.o)
+ *fill*         0x02032484        0x4
+ .rodata        0x02032488      0x184 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-except.o)
+ *fill*         0x0203260c        0x4
+ .rodata        0x02032610        0xd /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-finali.o)
+ *fill*         0x0203261d        0x3
+ .rodata        0x02032620      0x82c /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-nuelfu.o)
+ *fill*         0x02032e4c        0x4
+ .rodata        0x02032e50       0x42 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-tags.o)
+ *fill*         0x02032e92        0x6
+ .rodata        0x02032e98        0xd /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(g-except.o)
+ *fill*         0x02032ea5        0x3
+ .rodata        0x02032ea8       0xab /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(i-c.o)
+ *fill*         0x02032f53        0x5
+ .rodata        0x02032f58       0x24 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-arit64.o)
+ *fill*         0x02032f7c        0x4
+ .rodata        0x02032f80        0x5 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-exctab.o)
+ *fill*         0x02032f85        0x3
+ .rodata        0x02032f88       0x40 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-exnflt.o)
+ .rodata        0x02032fc8       0xd0 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-fatflt.o)
+                0x02033000                system__fat_flt__fat_float__r_neg_power
+                0x02032fc8                system__fat_flt__fat_float__log_power
+                0x02032fe4                system__fat_flt__fat_float__r_power
+ .rodata        0x02033098       0x68 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-finimp.o)
+ .rodata        0x02033100       0x47 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-finroo.o)
+ *fill*         0x02033147        0x1
+ .rodata        0x02033148        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-imgint.o)
+ .rodata        0x02033150       0x58 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-imgrea.o)
+ .rodata        0x020331a8        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-imguns.o)
+ .rodata        0x020331b0       0xb8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-powtab.o)
+                0x020331b0                system__powten_table__powten
+ .rodata        0x02033268       0x50 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-stache.o)
+ .rodata        0x020332b8       0x70 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-stalib.o)
+                0x020332b8                system__standard_library__constraint_error_name
+ .rodata        0x02033328      0x158 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-stratt.o)
+ .rodata        0x02033480        0xb /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-cio.o)
+ *fill*         0x0203348b        0x5
+ .rodata        0x02033490       0x77 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-raise.o)
+ *fill*         0x02033507        0x1
+ .rodata        0x02033508       0x50 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-init.o)
+ .rodata        0x02033558      0x188 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-fatllf.o)
+                0x02033558                system__fat_llf__fat_long_long_float__log_power
+                0x02033578                system__fat_llf__fat_long_long_float__r_power
+                0x020335b0                system__fat_llf__fat_long_long_float__r_neg_power
+ .rodata        0x020336e0        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-imgllu.o)
+ .rodata        0x020336e8       0x35 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-adaint.o)
+ *fill*         0x0203371d        0x3
+ .rodata        0x02033720       0xd0 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_atan.o)
+ .rodata        0x020337f0       0x30 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_tanh.o)
+ .rodata        0x02033820       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_acos.o)
+ .rodata        0x02033830       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_asin.o)
+ .rodata        0x02033840       0x28 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_exp.o)
+ .rodata        0x02033868       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_log.o)
+ .rodata        0x02033878       0x18 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_pow.o)
+ .rodata        0x02033890       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(w_sqrt.o)
+ .rodata        0x020338a0       0xf0 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_acos.o)
+ .rodata        0x02033990       0xf8 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_asin.o)
+ .rodata        0x02033a88       0xf8 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_exp.o)
+ .rodata        0x02033b80       0xd8 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_log.o)
+ .rodata        0x02033c58      0x208 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_pow.o)
+ .rodata        0x02033e60      0x228 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_rem_pio2.o)
+ .rodata        0x02034088       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(e_sqrt.o)
+ .rodata        0x02034098       0x80 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(k_cos.o)
+ .rodata        0x02034118       0xa0 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(k_rem_pio2.o)
+ .rodata        0x020341b8       0x70 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(k_sin.o)
+ .rodata        0x02034228       0xa8 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(k_tan.o)
+ .rodata        0x020342d0      0x110 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_expm1.o)
+ .rodata        0x020343e0       0x18 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_floor.o)
+ .rodata        0x020343f8        0x8 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_infconst.o)
+                0x020343f8                __infinity
+ .rodata        0x02034400        0x4 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_lib_ver.o)
+                0x02034400                __fdlib_version
+ *fill*         0x02034404        0x4
+ .rodata        0x02034408       0x10 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_rint.o)
+ .rodata        0x02034418       0x38 /usr/local/openravenscar/sparc-ork-elf/lib/libm.a(s_scalbn.o)
+ .rodata        0x02034450      0x100 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_divdi3.o)
+ .rodata        0x02034550        0x4 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_fixsfdi.o)
+ *fill*         0x02034554        0x4
+ .rodata        0x02034558       0x18 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_fixunsdfdi.o)
+ .rodata        0x02034570       0x18 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_fixunssfdi.o)
+ .rodata        0x02034588       0x10 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_floatdidf.o)
+ .rodata        0x02034598       0x10 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_floatdisf.o)
+ .rodata        0x020345a8      0x100 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_udivdi3.o)
+ .rodata        0x020346a8      0x100 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(_umoddi3.o)
+ .rodata        0x020347a8        0xb /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/libgcc.a(frame.o)
+ *fill*         0x020347b3        0x5
+ .rodata        0x020347b8        0x2 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(impure.o)
+ *fill*         0x020347ba        0x2
+ .rodata        0x020347bc       0x68 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(lcltime_r.o)
+ *fill*         0x02034824        0x4
+ .rodata        0x02034828       0xa8 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(vfprintf.o)
+ .rodata        0x020348d0       0x22 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(vfscanf.o)
+ *fill*         0x020348f2        0x6
+ .rodata        0x020348f8      0x101 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(ctype_.o)
+                0x020348f8                _ctype_
+ *fill*         0x020349f9        0x7
+ .rodata        0x02034a00       0x78 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(dtoa.o)
+ .rodata        0x02034a78       0x42 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(locale.o)
+ *fill*         0x02034aba        0x6
+ .rodata        0x02034ac0      0x138 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(mprec.o)
+                0x02034bc0                __mprec_tinytens
+                0x02034ad0                __mprec_tens
+                0x02034b98                __mprec_bigtens
+ .rodata        0x02034bf8       0x48 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(strtod.o)
+ .rodata        0x02034c40       0xb1 /usr/local/openravenscar/sparc-ork-elf/lib/libork.a(ada_exceptions.o)
+ *fill*         0x02034cf1        0xf
+                0x02034d00                .=ALIGN(0x10)
+                0x02034d00                text_end=.
 
-.data           0x02034cf0     0x2d54
-                0x02034cf0                data_start=.
+.data           0x02034d00     0x2d54
+                0x02034d00                data_start=.
  *(.data)
- .data          0x02034cf0        0x8 /usr/local/openravenscar/sparc-ork-elf/lib/ada_crt0.o
- .data          0x02034cf8      0x250 b~main.o
-                0x02034d4c                ada__exceptionsS
-                0x02034d7c                system__secondary_stackB
-                0x02034e60                system__tasking__debugB
-                0x02034d2c                system__arith_64B
-                0x02034e90                system__img_realB
-                0x02034ef0                pkg_task_collisionS
-                0x02034d84                system__parametersB
-                0x02034d38                gnat__exceptionsS
-                0x02034db0                system__finalization_rootS
-                0x02034d6c                system__machine_state_operationsB
-                0x02034e0c                kernel__interruptsS
-                0x02034e64                system__tasking__debugS
-                0x02034de8                kernel__threads__protectionS
-                0x02034edc                system__exn_fltS
-                0x02034ef4                ada__real_time__delaysB
-                0x02034e24                system__finalization_implementationS
-                0x02034d30                system__arith_64S
-                0x02034dc0                system__unsigned_typesS
-                0x02034f20                system__tasking__restricted__stagesS
-                0x02034dec                kernel__cpu_primitivesB
-                0x02034e50                system__taskingB
-                0x02034f0c                pkg_po_positionB
-                0x02034d28                kernel__parametersS
-                0x02034e68                interfaces__cB
-                0x02034e84                ada__characters__latin_1S
-                0x02034e48                system__os_primitivesB
-                0x02034f24                system__tasking__restrictedS
-                0x02034ec0                toolsS
-                0x02034e30                system__task_primitives__operationsB
-                0x02034f34                pkg_po_status_recordS
-                0x02034cfc                mainB
-                0x02034d9c                system__tracebackB
-                0x02034e88                system__img_intB
-                0x02034d00                system__standard_libraryB
-                0x02034dc4                system__task_primitivesS
-                0x02034f2c                pkg_task_displayS
-                0x02034d64                gnat__htableS
-                0x02034e98                system__fat_llfS
-                0x02034e80                ada__charactersS
-                0x02034f10                pkg_po_positionS
-                0x02034df0                kernel__cpu_primitivesS
-                0x02034e08                kernel__interruptsB
-                0x02034f14                pkg_po_speed_altitudeB
-                0x02034ed4                ada__numerics__elementary_functionsS
-                0x02034e74                devicesfss_v1S
-                0x02034f08                pkg_po_modeS
-                0x02034d04                system__standard_libraryS
-                0x02034d88                system__parametersS
-                0x02034f30                pkg_po_status_recordB
-                0x02034ec8                workloadS
-                0x02034d74                system__storage_elementsB
-                0x02034e38                kernel__threads__atcbB
-                0x02034d78                system__storage_elementsS
-                0x02034e00                kernel__timeB
-                0x02034d34                gnatS
-                0x02034f18                pkg_po_speed_altitudeS
-                0x02034df4                system__machine_codeS
-                0x02034ef8                ada__real_time__delaysS
-                0x02034f40                pkg_task_speedB
-                0x02034e40                system__os_interfaceB
-                0x02034e8c                system__img_intS
-                0x02034ddc                kernel__peripheralsS
-                0x02034e9c                system__img_lluB
-                0x02034e58                system__task_infoB
-                0x02034d50                gnat__heap_sort_aB
-                0x02034ecc                ada__numericsS
-                0x02034e34                system__task_primitives__operationsS
-                0x02034e5c                system__task_infoS
-                0x02034ee8                system__fat_fltS
-                0x02034eac                system__powten_tableS
-                0x02034d18                ada__real_timeS
-                0x02034f28                pkg_task_displayB
-                0x02034eb8                testing_1S
-                0x02034dfc                kernel__threads__queuesS
-                0x02034eb4                system__tasking__protected_objectsS
-                0x02034d20                systemS
-                0x02034db8                system__stream_attributesS
-                0x02034e04                kernel__timeS
-                0x02034e28                system__string_ops_concat_3B
-                0x02034df8                kernel__threads__queuesB
-                0x02034e6c                interfaces(char, signed)
-                0x02034d68                system__exceptionsS
-                0x02034dd4                kernel__memoryS
-                0x02034d24                kernelS
-                0x02034d14                ada__real_timeB
-                0x02034da8                system__string_opsS
-                0x02034e18                ada__finalizationB
-                0x02034e78                kernel__serial_outputB
-                0x02034dc8                kernel__threadsB
-                0x02034d94                system__stack_checkingB
-                0x02034d70                system__machine_state_operationsS
-                0x02034dd0                kernel__memoryB
-                0x02034dac                system__finalization_rootB
-                0x02034e3c                kernel__threads__atcbS
-                0x02034de4                kernel__threads__protectionB
-                0x02034e1c                ada__finalizationS
-                0x02034dd8                kernel__peripheralsB
-                0x02034d54                gnat__heap_sort_aS
-                0x02034ed8                ada__numerics__auxS
-                0x02034ec4                workloadB
-                0x02034d5c                system__exception_tableS
-                0x02034d44                ada__tagsS
-                0x02034efc                pkg_po_evading_stateB
-                0x02034e4c                system__os_primitivesS
-                0x02034eec                pkg_task_collisionB
-                0x02034e94                system__img_realS
-                0x02034ed0                ada__numerics__elementary_functionsB
-                0x02034f38                pkg_task_position_altitudeB
-                0x02034db4                system__stream_attributesB
-                0x02034d3c                ada__streamsS
-                0x02034d40                ada__tagsB
-                0x02034da4                system__string_opsB
-                0x02034ea0                system__img_lluS
-                0x02034f44                pkg_task_speedS
-                0x02034ea8                system__img_unsS
-                0x02034e14                ada__finalization__list_controllerS
-                0x02034f3c                pkg_task_position_altitudeS
-                0x02034dcc                kernel__threadsS
-                0x02034f00                pkg_po_evading_stateS
-                0x02034ea4                system__img_unsB
-                0x02034d60                gnat__htableB
-                0x02034e2c                system__string_ops_concat_3S
-                0x02034f04                pkg_po_modeB
-                0x02034da0                system__tracebackS
-                0x02034d08                fssB
-                0x02034e7c                kernel__serial_outputS
-                0x02034d0c                fssS
-                0x02034d8c                system__soft_linksB
-                0x02034e10                ada__finalization__list_controllerB
-                0x02034d98                system__stack_checkingS
-                0x02034dbc                ada__io_exceptionsS
-                0x02034d10                adaS
-                0x02034e54                system__taskingS
-                0x02034de0                kernel__peripherals__registersS
-                0x02034e70                devicesfss_v1B
-                0x02034d48                ada__exceptionsB
-                0x02034cf8                ada_main_E
-                0x02034f1c                system__tasking__restricted__stagesB
-                0x02034eb0                system__tasking__protected_objectsB
-                0x02034d80                system__secondary_stackS
-                0x02034e20                system__finalization_implementationB
-                0x02034e44                system__os_interfaceS
-                0x02034d90                system__soft_linksS
-                0x02034d58                system__exception_tableB
-                0x02034d1c                interfacesS
-                0x02034ebc                toolsB
-                0x02034ee0                system__exn_genB
-                0x02034ee4                system__exn_genS
- .data          0x02034f48        0xc ./pkg_po_mode.o
-                0x02034f4c                pkg_po_mode__plane_modeT
-                0x02034f48                pkg_po_mode_E
- .data          0x02034f54        0x1 ./pkg_po_speed_altitude.o
-                0x02034f54                pkg_po_speed_altitude_E
- *fill*         0x02034f55        0x3
- .data          0x02034f58     0x15e4 ./testing_1.o
-                0x0203621c                testing_1__pilotbutton_simulation
-                0x02035bdc                testing_1__power_simulation
-                0x02034f5c                testing_1__distance_simulation
-                0x02035efc                testing_1__pilotpresence_simulation
-                0x0203559c                testing_1__joystick_simulation
-                0x02034f58                testing_1__initial_altitude
-                0x0203527c                testing_1__light_intensity_simulation
- .data          0x0203653c       0x14 ./devicesfss_v1.o
-                0x02036548                devicesfss_v1__light_statesT
-                0x0203653c                devicesfss_v1_E
-                0x02036540                devicesfss_v1__joystick_samples_indexT
- .data          0x02036550        0x1 ./pkg_po_evading_state.o
-                0x02036550                pkg_po_evading_state_E
- .data          0x02036551        0x1 ./pkg_po_position.o
-                0x02036551                pkg_po_position_E
- .data          0x02036552        0x1 ./pkg_po_status_record.o
-                0x02036552                pkg_po_status_record_E
- *fill*         0x02036553        0x5
- .data          0x02036558       0x38 ./workload.o
-                0x0203657c                workload__workload_failure
-                0x02036558                workload_E
-                0x02036560                workload__workload_failureE
- .data          0x02036590        0x1 ./tools.o
-                0x02036590                tools_E
- *fill*         0x02036591        0x3
- .data          0x02036594        0x8 ./pkg_task_speed.o
-                0x02036594                pkg_task_speed_E
-                0x02036595                pkg_task_speed__task_speedTKE
-                0x02036598                pkg_task_speed__task_speedTKZ
- .data          0x0203659c        0x8 ./pkg_task_position_altitude.o
-                0x0203659c                pkg_task_position_altitude_E
-                0x020365a0                pkg_task_position_altitude__task_position_altitudeTKZ
-                0x0203659d                pkg_task_position_altitude__task_position_altitudeTKE
- .data          0x020365a4        0x8 ./pkg_task_display.o
-                0x020365a8                pkg_task_display__task_displayTKZ
-                0x020365a5                pkg_task_display__task_displayTKE
-                0x020365a4                pkg_task_display_E
- .data          0x020365ac        0x8 ./pkg_task_collision.o
-                0x020365ac                pkg_task_collision_E
-                0x020365ad                pkg_task_collision__task_collisionTKE
-                0x020365b0                pkg_task_collision__task_collisionTKZ
- .data          0x020365b4        0x1 ./fss.o
-                0x020365b4                fss_E
- *fill*         0x020365b5        0x3
- .data          0x020365b8       0x38 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(a-reatim.o)
-                0x020365e8                ada__real_time__tick
-                0x020365d0                ada__real_time__time_span_last
-                0x020365c0                ada__real_time__time_last
-                0x020365c8                ada__real_time__time_span_first
-                0x020365d8                ada__real_time__time_span_zero
-                0x020365b8                ada__real_time__time_first
-                0x020365e0                ada__real_time__time_span_unit
- .data          0x020365f0        0x4 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taprob.o)
-                0x020365f0                system__tasking__protected_objects__null_po
- *fill*         0x020365f4        0x4
- .data          0x020365f8       0x34 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taprop.o)
-                0x020365f8                system__task_primitives__operations__lock_levelT
-                0x02036618                system__task_primitives__operations__dummy_task_id
-                0x02036614                system__task_primitives__operations__environment_task_id
-                0x02036620                system__task_primitives__operations__next_serial_number
-                0x02036610                system__task_primitives__operations__atcb_index
-                0x02036628                system__task_primitives__operations__exit_task_procedure
- .data          0x0203662c       0xb8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taskin.o)
-                0x020366b0                system__tasking__call_modesT
-                0x020366ac                system__tasking__null_task
-                0x0203662c                system__tasking__environment_task_level
-                0x02036634                system__tasking__library_task_level
-                0x0203664c                system__tasking__entry_call_stateT
-                0x020366a4                system__tasking__interrupt_manager_id
-                0x02036638                system__tasking__unspecified_priority
-                0x0203663c                system__tasking__priority_not_boosted
-                0x02036664                system__tasking__task_statesT
-                0x02036640                system__tasking__max_atc_nesting
-                0x02036644                system__tasking__atc_level_infinity
-                0x02036648                system__tasking__max_select
-                0x020366a8                system__tasking__all_tasks_list
-                0x02036630                system__tasking__independent_task_level
-                0x020366c0                system__tasking__select_modesT
- .data          0x020366e4        0x4 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-interrupts.o)
-                0x020366e4                current_interrupt_priority
- .data          0x020366e8        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-threads.o)
-                0x020366ec                kernel__threads__null_thread_id
-                0x020366e8                kernel__threads_E
- .data          0x020366f0        0x1 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-threads-atcb.o)
-                0x020366f0                kernel__threads__atcb_E
- *fill*         0x020366f1        0x3
- .data          0x020366f4       0x18 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-threads-queues.o)
-                0x02036700                kernel__threads__queues__environment_thread
-                0x02036708                kernel__threads__queues__head_alarm_id
-                0x020366f8                kernel__threads__queues__last_thread_pos
-                0x020366fc                kernel__threads__queues__dummy_thread
-                0x020366f4                running_thread
-                0x02036704                kernel__threads__queues__head
- .data          0x0203670c        0x2 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-threads-protection.o)
-                0x0203670c                kernel__threads__protection_E
-                0x0203670d                kernel__threads__protection__pending_context_switch
- *fill*         0x0203670e        0x2
- .data          0x02036710       0x19 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-time.o)
-                0x02036718                ork_tick
-                0x02036710                kernel__time_E
- *fill*         0x02036729        0x3
- .data          0x0203672c       0x10 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-memory.o)
-                0x02036734                interrupt_stack
-                0x0203672c                kernel__memory_E
-                0x02036738                environment_stack
- .data          0x0203673c       0x1c /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-cpu_primitives.o)
-                0x0203673c                kernel__cpu_primitives_E
-                0x0203674c                kernel__cpu_primitives__psr
-                0x02036740                kernel__cpu_primitives__pc
-                0x02036744                kernel__cpu_primitives__npc
-                0x02036754                kernel__cpu_primitives__protection_end
-                0x02036748                kernel__cpu_primitives__sp
-                0x02036750                kernel__cpu_primitives__protection_begin
- .data          0x02036758       0x78 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-peripherals-registers.o)
-                0x020367c0                kernel__peripherals__registers__interrupt_force
-                0x020367c8                kernel__peripherals__registers__uart_channel_a
-                0x02036790                kernel__peripherals__registers__uart_channel_a_rx_tx_register_address
-                0x02036774                kernel__peripherals__registers__watchdog_trap_door_set_register_address
-                0x020367b8                kernel__peripherals__registers__watchdog_trap_door_set
-                0x0203676c                kernel__peripherals__registers__general_purpose_timer_scaler_address
-                0x020367c4                kernel__peripherals__registers__uart_status
-                0x020367a4                kernel__peripherals__registers__real_time_clock_counter
-                0x0203678c                kernel__peripherals__registers__interrupt_force_register_address
-                0x020367a0                kernel__peripherals__registers__test_control
-                0x02036788                kernel__peripherals__registers__interrupt_mask_register_address
-                0x02036758                kernel__peripherals__registers__control_register_address
-                0x02036778                Segment_1_Base
-                0x02036798                kernel__peripherals__registers__uart_status_register_address
-                0x02036764                kernel__peripherals__registers__general_purpose_timer_counter_address
-                0x020367bc                kernel__peripherals__registers__interrupt_mask
-                0x02036794                kernel__peripherals__registers__uart_channel_b_rx_tx_register_address
-                0x020367b0                kernel__peripherals__registers__general_purpose_timer_scaler
-                0x020367b4                kernel__peripherals__registers__timer_control
-                0x0203677c                Segment_2_Base
-                0x020367ac                kernel__peripherals__registers__real_time_clock_scaler
-                0x02036770                kernel__peripherals__registers__timer_control_register_address
-                0x020367a8                kernel__peripherals__registers__general_purpose_timer_counter
-                0x02036780                Segment_1_End
-                0x02036784                Segment_2_End
-                0x0203675c                kernel__peripherals__registers__test_control_register_address
-                0x020367cc                kernel__peripherals__registers__uart_channel_b
-                0x02036760                kernel__peripherals__registers__real_time_clock_counter_address
-                0x02036768                kernel__peripherals__registers__real_time_clock_scaler_address
-                0x0203679c                kernel__peripherals__registers__control
- .data          0x020367d0       0x70 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-peripherals.o)
-                0x02036810                kernel__peripherals__masked_hardware_errors
-                0x020367d0                kernel__peripherals_E
-                0x020367ec                kernel__peripherals__external_interrupt_2
-                0x020367d4                kernel__peripherals__clock_freq_hz
-                0x02036828                kernel__peripherals__uart_stop_bitsT
-                0x02036814                kernel__peripherals__access_protection_segment_idT
-                0x0203680c                kernel__peripherals__external_interrupt_0
-                0x02036800                kernel__peripherals__uart_b_ready
-                0x02036838                kernel__peripherals__periodic_scaler
-                0x02036808                kernel__peripherals__external_interrupt_1
-                0x0203683c                kernel__peripherals__periodic_count
-                0x020367f0                kernel__peripherals__dma_time_out
-                0x02036804                kernel__peripherals__uart_a_ready
-                0x020367d8                kernel__peripherals__watch_dog_time_out
-                0x020367e4                kernel__peripherals__general_purpose_timer
-                0x0203681c                kernel__peripherals__uart_parityT
-                0x02036830                kernel__peripherals__uart_channelT
-                0x020367e0                kernel__peripherals__real_time_clock
-                0x020367dc                kernel__peripherals__external_interrupt_4
-                0x020367e8                kernel__peripherals__external_interrupt_3
-                0x020367f4                kernel__peripherals__dma_access_error
-                0x020367f8                kernel__peripherals__uart_error
-                0x020367fc                kernel__peripherals__correctable_error_in_memory
- .data          0x02036840        0x1 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-serial_output.o)
-                0x02036840                kernel__serial_output_E
- *fill*         0x02036841        0x3
- .data          0x02036844      0x428 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(install_handler.o)
-                0x02036c64                Coming_Task_Buffer
-                0x02036c58                Context_Switch_Necessary
-                0x02036c5c                Current_Task_Buffer
-                0x02036c60                Coming_Task_Id
-                0x02036c54                ISR_Nest_Level
-                0x02036c68                FP_Save_Pending
- *fill*         0x02036c6c        0x4
- .data          0x02036c70       0x15 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-except.o)
-                0x02036c80                ada__exceptions__counter
-                0x02036c70                ada__exceptions__null_loc
-                0x02036c74                ada__exceptions__null_id
-                0x02036c78                ada__exceptions__subprogram_descriptors
- *fill*         0x02036c85        0x3
- .data          0x02036c88       0x79 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-filico.o)
-                0x02036ccc                ada__finalization__list_controller__list_controllerF
-                0x02036cd0                ada__finalization__list_controller__list_controllerE
-                0x02036c90                ada__finalization__list_controller__simple_list_controllerE
-                0x02036c88                ada__finalization__list_controller__simple_list_controllerP
-                0x02036c8c                ada__finalization__list_controller__simple_list_controllerF
-                0x02036cc8                ada__finalization__list_controller__list_controllerP
- *fill*         0x02036d01        0x7
- .data          0x02036d08       0x54 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-finali.o)
-                0x02036d30                ada__finalization__limited_controlledF
-                0x02036d2c                ada__finalization__limited_controlledP
-                0x02036d38                ada__finalization__limited_controlledE
-                0x02036d0c                ada__finalization__controlledF
-                0x02036d08                ada__finalization__controlledP
-                0x02036d10                ada__finalization__controlledE
- *fill*         0x02036d5c        0x4
- .data          0x02036d60      0x1ac /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-ioexce.o)
-                0x02036e8c                ada__io_exceptions__end_error
-                0x02036ea0                ada__io_exceptions__data_errorE
-                0x02036ec0                ada__io_exceptions__data_error
-                0x02036e38                ada__io_exceptions__device_errorE
-                0x02036d80                ada__io_exceptions__status_error
-                0x02036e58                ada__io_exceptions__device_error
-                0x02036d98                ada__io_exceptions__mode_errorE
-                0x02036e08                ada__io_exceptions__use_errorE
-                0x02036ed8                ada__io_exceptions__layout_errorE
-                0x02036db8                ada__io_exceptions__mode_error
-                0x02036dd0                ada__io_exceptions__name_errorE
-                0x02036e70                ada__io_exceptions__end_errorE
-                0x02036e24                ada__io_exceptions__use_error
-                0x02036df0                ada__io_exceptions__name_error
-                0x02036ef8                ada__io_exceptions__layout_error
-                0x02036d60                ada__io_exceptions__status_errorE
- *fill*         0x02036f0c        0x4
- .data          0x02036f10       0x30 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-numeri.o)
-                0x02036f10                ada__numerics__argument_errorE
-                0x02036f2c                ada__numerics__argument_error
- .data          0x02036f40       0x25 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-stream.o)
-                0x02036f44                ada__streams__root_stream_typeF
-                0x02036f48                ada__streams__root_stream_typeE
-                0x02036f40                ada__streams__root_stream_typeP
- *fill*         0x02036f65        0x3
- .data          0x02036f68       0x49 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-tags.o)
-                0x02036f94                ada__tags__dt_entry_size
-                0x02036fac                ada__tags__external_tag_htable__iterator_ptrXn
-                0x02036f98                ada__tags__tsd_prologue_size
-                0x02036f7c                ada__tags__tag_error
-                0x02036f90                ada__tags__dt_prologue_size
-                0x02036fa0                ada__tags__external_tag_htable__null_ptrXn
-                0x02036fb0                ada__tags__external_tag_htable__iterator_startedXn
-                0x02036f9c                ada__tags__tsd_entry_size
-                0x02036fa4                ada__tags__wide_booleanT
-                0x02036f68                ada__tags__tag_errorE
- *fill*         0x02036fb1        0x7
- .data          0x02036fb8       0x27 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(g-except.o)
-                0x02036fc0                gnat__exceptions__exception_typeE
-                0x02036fb8                gnat__exceptions__exception_typeP
-                0x02036fbc                gnat__exceptions__exception_typeF
- *fill*         0x02036fdf        0x1
- .data          0x02036fe0       0x3c /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(i-c.o)
-                0x02036fe0                interfaces__c__nul
-                0x02037008                interfaces__c__terminator_error
-                0x02036fe2                interfaces__c__wide_nul
-                0x02036fe8                interfaces__c__terminator_errorE
- .data          0x0203701c        0xc /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-except.o)
-                0x0203701c                system__exceptions__others_id
-                0x02037020                system__exceptions__all_others_id
-                0x02037024                system__exceptions__no_info
- .data          0x02037028        0x9 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-exctab.o)
-                0x0203702c                system__exception_table__exception_htable__iterator_ptrXn
-                0x02037028                system__exception_table__exception_htable__null_ptrXn
-                0x02037030                system__exception_table__exception_htable__iterator_startedXn
- *fill*         0x02037031        0x3
- .data          0x02037034       0x14 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-fatflt.o)
-                0x02037034                system__fat_flt__fat_float__float_radix
-                0x02037044                system__fat_flt__fat_float__invrad
-                0x0203703c                system__fat_flt__fat_float__radix_to_m_minus_1
-                0x02037040                system__fat_flt__fat_float__rad
-                0x02037038                system__fat_flt__fat_float__float_radix_inv
- .data          0x02037048       0x8d /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-finimp.o)
-                0x020370a0                system__finalization_implementation__record_controllerE
-                0x0203704c                system__finalization_implementation__limited_record_controllerP
-                0x02037050                system__finalization_implementation__limited_record_controllerF
-                0x0203709c                system__finalization_implementation__record_controllerF
-                0x02037058                system__finalization_implementation__limited_record_controllerE
-                0x02037048                system__finalization_implementation__global_final_list
-                0x02037098                system__finalization_implementation__record_controllerP
- *fill*         0x020370d5        0x3
- .data          0x020370d8       0x69 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-finroo.o)
-                0x020370e0                system__finalization_root__empty_root_controlledE
-                0x020370d8                system__finalization_root__empty_root_controlledP
-                0x020370dc                system__finalization_root__empty_root_controlledF
-                0x02037110                system__finalization_root__root_controlledP
-                0x02037118                system__finalization_root__root_controlledE
-                0x02037114                system__finalization_root__root_controlledF
- *fill*         0x02037141        0x3
- .data          0x02037144        0xf /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-parame.o)
-                0x02037144                system__parameters__unspecified_size
-                0x02037151                system__parameters__stack_grows_down
-                0x02037150                system__parameters__sec_stack_dynamic
-                0x02037152                system__parameters__garbage_collected
-                0x02037148                system__parameters__dynamic
-                0x0203714c                system__parameters__sec_stack_ratio
- .data          0x02037153        0x1 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-secsta.o)
-                0x02037153                system__secondary_stack__ss_ratio_dynamic
- .data          0x02037154        0xc /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-stache.o)
-                0x02037158                system__stack_checking__null_stack
-                0x02037154                system__stack_checking__multi_processor
-                0x0203715c                _gnat_stack_cache
- .data          0x02037160       0xcc /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-stalib.o)
-                0x02037160                system__standard_library__program_error_name
-                0x020371a0                system__standard_library__numeric_error_name
-                0x020371d8                program_error
-                0x02037228                system__standard_library__local_partition_id
-                0x02037200                tasking_error
-                0x02037214                _abort_signal
-                0x02037190                system__standard_library__abort_signal_name
-                0x020371c4                numeric_error
-                0x02037170                system__standard_library__storage_error_name
-                0x02037180                system__standard_library__tasking_error_name
-                0x020371b0                constraint_error
-                0x020371ec                storage_error
- .data          0x0203722c       0x5c /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-soflin.o)
-                0x02037238                system__soft_links__update_exception
-                0x02037274                system__soft_links__enter_master
-                0x0203722c                system__soft_links__abort_defer
-                0x0203725c                system__soft_links__set_machine_state_addr
-                0x02037248                system__soft_links__get_jmpbuf_address
-                0x0203724c                system__soft_links__set_jmpbuf_address
-                0x02037284                system__soft_links__task_wrapper_address
-                0x0203723c                system__soft_links__check_abort_status
-                0x02037268                system__soft_links__get_current_excep
-                0x02037280                system__soft_links__timed_delay
-                0x02037234                system__soft_links__abort_handler
-                0x02037250                system__soft_links__get_sec_stack_addr
-                0x02037230                system__soft_links__abort_undefer
-                0x02037258                system__soft_links__get_machine_state_addr
-                0x0203726c                system__soft_links__get_stack_info
-                0x02037244                system__soft_links__unlock_task
-                0x02037254                system__soft_links__set_sec_stack_addr
-                0x0203727c                system__soft_links__clock
-                0x02037270                system__soft_links__current_master
-                0x02037278                system__soft_links__complete_master
-                0x02037260                system__soft_links__get_exc_stack_addr
-                0x02037240                system__soft_links__lock_task
-                0x02037264                system__soft_links__set_exc_stack_addr
- .data          0x02037288        0xc /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-argv.o)
-                0x02037288                gnat_argc
-                0x02037290                gnat_envp
-                0x0203728c                gnat_argv
- .data          0x02037294        0x4 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-exit.o)
-                0x02037294                gnat_exit_status
- .data          0x02037298       0x18 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-init.o)
-                0x020372a0                __gl_wc_encoding
-                0x020372a8                __gl_unreserve_all_interrupts
-                0x020372ac                __gl_exception_tracebacks
-                0x02037298                __gl_main_priority
-                0x020372a4                __gl_adafinal_ptr
-                0x020372a1                __gl_locking_policy
-                0x020372a3                __gl_task_dispatching_policy
-                0x020372a2                __gl_queuing_policy
-                0x0203729c                __gl_time_slice_val
- .data          0x020372b0       0x28 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-fatllf.o)
-                0x020372c0                system__fat_llf__fat_long_long_float__radix_to_m_minus_1
-                0x020372b0                system__fat_llf__fat_long_long_float__float_radix
-                0x020372b8                system__fat_llf__fat_long_long_float__float_radix_inv
-                0x020372d0                system__fat_llf__fat_long_long_float__invrad
-                0x020372c8                system__fat_llf__fat_long_long_float__rad
- .data          0x020372d8        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-adaint.o)
-                0x020372d8                Dir_Separator
-                0x020372dc                _gnat_library_template
- .data          0x020372e0      0x2f0 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(impure.o)
-                0x020375cc                _impure_ptr
- .data          0x020375d0      0x444 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(mallocr.o)
-                0x020379dc                __malloc_top_pad
-                0x020379e4                __malloc_max_sbrked_mem
-                0x020379e0                __malloc_sbrk_base
-                0x020379ec                __malloc_current_mallinfo
-                0x020375d0                __malloc_av_
-                0x020379e8                __malloc_max_total_mem
-                0x020379d8                __malloc_trim_threshold
- .data          0x02037a14        0x8 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(environ.o)
-                0x02037a18                environ
- *fill*         0x02037a1c        0x4
- .data          0x02037a20       0x18 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(locale.o)
-                0x02037a20                __mb_cur_max
- .data          0x02037a38        0x4 /usr/local/openravenscar/sparc-ork-elf/lib/libork.a(sbrk.o)
- .data          0x02037a3c        0x8 /usr/local/openravenscar/sparc-ork-elf/lib/libork.a(uart.o)
-                0x02037a3c                uart_status
-                0x02037a40                uart_channel_a
-                0x02037a44                data_end=.
+ .data          0x02034d00        0x8 /usr/local/openravenscar/sparc-ork-elf/lib/ada_crt0.o
+ .data          0x02034d08      0x250 b~main.o
+                0x02034d5c                ada__exceptionsS
+                0x02034d8c                system__secondary_stackB
+                0x02034e70                system__tasking__debugB
+                0x02034d3c                system__arith_64B
+                0x02034ea0                system__img_realB
+                0x02034f00                pkg_task_collisionS
+                0x02034d94                system__parametersB
+                0x02034d48                gnat__exceptionsS
+                0x02034dc0                system__finalization_rootS
+                0x02034d7c                system__machine_state_operationsB
+                0x02034e1c                kernel__interruptsS
+                0x02034e74                system__tasking__debugS
+                0x02034df8                kernel__threads__protectionS
+                0x02034eec                system__exn_fltS
+                0x02034f04                ada__real_time__delaysB
+                0x02034e34                system__finalization_implementationS
+                0x02034d40                system__arith_64S
+                0x02034dd0                system__unsigned_typesS
+                0x02034f30                system__tasking__restricted__stagesS
+                0x02034dfc                kernel__cpu_primitivesB
+                0x02034e60                system__taskingB
+                0x02034f1c                pkg_po_positionB
+                0x02034d38                kernel__parametersS
+                0x02034e78                interfaces__cB
+                0x02034e94                ada__characters__latin_1S
+                0x02034e58                system__os_primitivesB
+                0x02034f34                system__tasking__restrictedS
+                0x02034ed0                toolsS
+                0x02034e40                system__task_primitives__operationsB
+                0x02034f44                pkg_po_status_recordS
+                0x02034d0c                mainB
+                0x02034dac                system__tracebackB
+                0x02034e98                system__img_intB
+                0x02034d10                system__standard_libraryB
+                0x02034dd4                system__task_primitivesS
+                0x02034f3c                pkg_task_displayS
+                0x02034d74                gnat__htableS
+                0x02034ea8                system__fat_llfS
+                0x02034e90                ada__charactersS
+                0x02034f20                pkg_po_positionS
+                0x02034e00                kernel__cpu_primitivesS
+                0x02034e18                kernel__interruptsB
+                0x02034f24                pkg_po_speed_altitudeB
+                0x02034ee4                ada__numerics__elementary_functionsS
+                0x02034e84                devicesfss_v1S
+                0x02034f18                pkg_po_modeS
+                0x02034d14                system__standard_libraryS
+                0x02034d98                system__parametersS
+                0x02034f40                pkg_po_status_recordB
+                0x02034ed8                workloadS
+                0x02034d84                system__storage_elementsB
+                0x02034e48                kernel__threads__atcbB
+                0x02034d88                system__storage_elementsS
+                0x02034e10                kernel__timeB
+                0x02034d44                gnatS
+                0x02034f28                pkg_po_speed_altitudeS
+                0x02034e04                system__machine_codeS
+                0x02034f08                ada__real_time__delaysS
+                0x02034f50                pkg_task_speedB
+                0x02034e50                system__os_interfaceB
+                0x02034e9c                system__img_intS
+                0x02034dec                kernel__peripheralsS
+                0x02034eac                system__img_lluB
+                0x02034e68                system__task_infoB
+                0x02034d60                gnat__heap_sort_aB
+                0x02034edc                ada__numericsS
+                0x02034e44                system__task_primitives__operationsS
+                0x02034e6c                system__task_infoS
+                0x02034ef8                system__fat_fltS
+                0x02034ebc                system__powten_tableS
+                0x02034d28                ada__real_timeS
+                0x02034f38                pkg_task_displayB
+                0x02034ec8                testing_1S
+                0x02034e0c                kernel__threads__queuesS
+                0x02034ec4                system__tasking__protected_objectsS
+                0x02034d30                systemS
+                0x02034dc8                system__stream_attributesS
+                0x02034e14                kernel__timeS
+                0x02034e38                system__string_ops_concat_3B
+                0x02034e08                kernel__threads__queuesB
+                0x02034e7c                interfaces(char, signed)
+                0x02034d78                system__exceptionsS
+                0x02034de4                kernel__memoryS
+                0x02034d34                kernelS
+                0x02034d24                ada__real_timeB
+                0x02034db8                system__string_opsS
+                0x02034e28                ada__finalizationB
+                0x02034e88                kernel__serial_outputB
+                0x02034dd8                kernel__threadsB
+                0x02034da4                system__stack_checkingB
+                0x02034d80                system__machine_state_operationsS
+                0x02034de0                kernel__memoryB
+                0x02034dbc                system__finalization_rootB
+                0x02034e4c                kernel__threads__atcbS
+                0x02034df4                kernel__threads__protectionB
+                0x02034e2c                ada__finalizationS
+                0x02034de8                kernel__peripheralsB
+                0x02034d64                gnat__heap_sort_aS
+                0x02034ee8                ada__numerics__auxS
+                0x02034ed4                workloadB
+                0x02034d6c                system__exception_tableS
+                0x02034d54                ada__tagsS
+                0x02034f0c                pkg_po_evading_stateB
+                0x02034e5c                system__os_primitivesS
+                0x02034efc                pkg_task_collisionB
+                0x02034ea4                system__img_realS
+                0x02034ee0                ada__numerics__elementary_functionsB
+                0x02034f48                pkg_task_position_altitudeB
+                0x02034dc4                system__stream_attributesB
+                0x02034d4c                ada__streamsS
+                0x02034d50                ada__tagsB
+                0x02034db4                system__string_opsB
+                0x02034eb0                system__img_lluS
+                0x02034f54                pkg_task_speedS
+                0x02034eb8                system__img_unsS
+                0x02034e24                ada__finalization__list_controllerS
+                0x02034f4c                pkg_task_position_altitudeS
+                0x02034ddc                kernel__threadsS
+                0x02034f10                pkg_po_evading_stateS
+                0x02034eb4                system__img_unsB
+                0x02034d70                gnat__htableB
+                0x02034e3c                system__string_ops_concat_3S
+                0x02034f14                pkg_po_modeB
+                0x02034db0                system__tracebackS
+                0x02034d18                fssB
+                0x02034e8c                kernel__serial_outputS
+                0x02034d1c                fssS
+                0x02034d9c                system__soft_linksB
+                0x02034e20                ada__finalization__list_controllerB
+                0x02034da8                system__stack_checkingS
+                0x02034dcc                ada__io_exceptionsS
+                0x02034d20                adaS
+                0x02034e64                system__taskingS
+                0x02034df0                kernel__peripherals__registersS
+                0x02034e80                devicesfss_v1B
+                0x02034d58                ada__exceptionsB
+                0x02034d08                ada_main_E
+                0x02034f2c                system__tasking__restricted__stagesB
+                0x02034ec0                system__tasking__protected_objectsB
+                0x02034d90                system__secondary_stackS
+                0x02034e30                system__finalization_implementationB
+                0x02034e54                system__os_interfaceS
+                0x02034da0                system__soft_linksS
+                0x02034d68                system__exception_tableB
+                0x02034d2c                interfacesS
+                0x02034ecc                toolsB
+                0x02034ef0                system__exn_genB
+                0x02034ef4                system__exn_genS
+ .data          0x02034f58        0xc ./pkg_po_mode.o
+                0x02034f5c                pkg_po_mode__plane_modeT
+                0x02034f58                pkg_po_mode_E
+ .data          0x02034f64        0x1 ./pkg_po_speed_altitude.o
+                0x02034f64                pkg_po_speed_altitude_E
+ *fill*         0x02034f65        0x3
+ .data          0x02034f68     0x15e4 ./testing_1.o
+                0x0203622c                testing_1__pilotbutton_simulation
+                0x02035bec                testing_1__power_simulation
+                0x02034f6c                testing_1__distance_simulation
+                0x02035f0c                testing_1__pilotpresence_simulation
+                0x020355ac                testing_1__joystick_simulation
+                0x02034f68                testing_1__initial_altitude
+                0x0203528c                testing_1__light_intensity_simulation
+ .data          0x0203654c       0x14 ./devicesfss_v1.o
+                0x02036558                devicesfss_v1__light_statesT
+                0x0203654c                devicesfss_v1_E
+                0x02036550                devicesfss_v1__joystick_samples_indexT
+ .data          0x02036560        0x1 ./pkg_po_evading_state.o
+                0x02036560                pkg_po_evading_state_E
+ .data          0x02036561        0x1 ./pkg_po_position.o
+                0x02036561                pkg_po_position_E
+ .data          0x02036562        0x1 ./pkg_po_status_record.o
+                0x02036562                pkg_po_status_record_E
+ *fill*         0x02036563        0x5
+ .data          0x02036568       0x38 ./workload.o
+                0x0203658c                workload__workload_failure
+                0x02036568                workload_E
+                0x02036570                workload__workload_failureE
+ .data          0x020365a0        0x1 ./tools.o
+                0x020365a0                tools_E
+ *fill*         0x020365a1        0x3
+ .data          0x020365a4        0x8 ./pkg_task_speed.o
+                0x020365a4                pkg_task_speed_E
+                0x020365a5                pkg_task_speed__task_speedTKE
+                0x020365a8                pkg_task_speed__task_speedTKZ
+ .data          0x020365ac        0x8 ./pkg_task_position_altitude.o
+                0x020365ac                pkg_task_position_altitude_E
+                0x020365b0                pkg_task_position_altitude__task_position_altitudeTKZ
+                0x020365ad                pkg_task_position_altitude__task_position_altitudeTKE
+ .data          0x020365b4        0x8 ./pkg_task_display.o
+                0x020365b8                pkg_task_display__task_displayTKZ
+                0x020365b5                pkg_task_display__task_displayTKE
+                0x020365b4                pkg_task_display_E
+ .data          0x020365bc        0x8 ./pkg_task_collision.o
+                0x020365bc                pkg_task_collision_E
+                0x020365bd                pkg_task_collision__task_collisionTKE
+                0x020365c0                pkg_task_collision__task_collisionTKZ
+ .data          0x020365c4        0x1 ./fss.o
+                0x020365c4                fss_E
+ *fill*         0x020365c5        0x3
+ .data          0x020365c8       0x38 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(a-reatim.o)
+                0x020365f8                ada__real_time__tick
+                0x020365e0                ada__real_time__time_span_last
+                0x020365d0                ada__real_time__time_last
+                0x020365d8                ada__real_time__time_span_first
+                0x020365e8                ada__real_time__time_span_zero
+                0x020365c8                ada__real_time__time_first
+                0x020365f0                ada__real_time__time_span_unit
+ .data          0x02036600        0x4 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taprob.o)
+                0x02036600                system__tasking__protected_objects__null_po
+ *fill*         0x02036604        0x4
+ .data          0x02036608       0x34 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taprop.o)
+                0x02036608                system__task_primitives__operations__lock_levelT
+                0x02036628                system__task_primitives__operations__dummy_task_id
+                0x02036624                system__task_primitives__operations__environment_task_id
+                0x02036630                system__task_primitives__operations__next_serial_number
+                0x02036620                system__task_primitives__operations__atcb_index
+                0x02036638                system__task_primitives__operations__exit_task_procedure
+ .data          0x0203663c       0xb8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-taskin.o)
+                0x020366c0                system__tasking__call_modesT
+                0x020366bc                system__tasking__null_task
+                0x0203663c                system__tasking__environment_task_level
+                0x02036644                system__tasking__library_task_level
+                0x0203665c                system__tasking__entry_call_stateT
+                0x020366b4                system__tasking__interrupt_manager_id
+                0x02036648                system__tasking__unspecified_priority
+                0x0203664c                system__tasking__priority_not_boosted
+                0x02036674                system__tasking__task_statesT
+                0x02036650                system__tasking__max_atc_nesting
+                0x02036654                system__tasking__atc_level_infinity
+                0x02036658                system__tasking__max_select
+                0x020366b8                system__tasking__all_tasks_list
+                0x02036640                system__tasking__independent_task_level
+                0x020366d0                system__tasking__select_modesT
+ .data          0x020366f4        0x4 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-interrupts.o)
+                0x020366f4                current_interrupt_priority
+ .data          0x020366f8        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-threads.o)
+                0x020366fc                kernel__threads__null_thread_id
+                0x020366f8                kernel__threads_E
+ .data          0x02036700        0x1 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-threads-atcb.o)
+                0x02036700                kernel__threads__atcb_E
+ *fill*         0x02036701        0x3
+ .data          0x02036704       0x18 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-threads-queues.o)
+                0x02036710                kernel__threads__queues__environment_thread
+                0x02036718                kernel__threads__queues__head_alarm_id
+                0x02036708                kernel__threads__queues__last_thread_pos
+                0x0203670c                kernel__threads__queues__dummy_thread
+                0x02036704                running_thread
+                0x02036714                kernel__threads__queues__head
+ .data          0x0203671c        0x2 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-threads-protection.o)
+                0x0203671c                kernel__threads__protection_E
+                0x0203671d                kernel__threads__protection__pending_context_switch
+ *fill*         0x0203671e        0x2
+ .data          0x02036720       0x19 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-time.o)
+                0x02036728                ork_tick
+                0x02036720                kernel__time_E
+ *fill*         0x02036739        0x3
+ .data          0x0203673c       0x10 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-memory.o)
+                0x02036744                interrupt_stack
+                0x0203673c                kernel__memory_E
+                0x02036748                environment_stack
+ .data          0x0203674c       0x1c /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-cpu_primitives.o)
+                0x0203674c                kernel__cpu_primitives_E
+                0x0203675c                kernel__cpu_primitives__psr
+                0x02036750                kernel__cpu_primitives__pc
+                0x02036754                kernel__cpu_primitives__npc
+                0x02036764                kernel__cpu_primitives__protection_end
+                0x02036758                kernel__cpu_primitives__sp
+                0x02036760                kernel__cpu_primitives__protection_begin
+ .data          0x02036768       0x78 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-peripherals-registers.o)
+                0x020367d0                kernel__peripherals__registers__interrupt_force
+                0x020367d8                kernel__peripherals__registers__uart_channel_a
+                0x020367a0                kernel__peripherals__registers__uart_channel_a_rx_tx_register_address
+                0x02036784                kernel__peripherals__registers__watchdog_trap_door_set_register_address
+                0x020367c8                kernel__peripherals__registers__watchdog_trap_door_set
+                0x0203677c                kernel__peripherals__registers__general_purpose_timer_scaler_address
+                0x020367d4                kernel__peripherals__registers__uart_status
+                0x020367b4                kernel__peripherals__registers__real_time_clock_counter
+                0x0203679c                kernel__peripherals__registers__interrupt_force_register_address
+                0x020367b0                kernel__peripherals__registers__test_control
+                0x02036798                kernel__peripherals__registers__interrupt_mask_register_address
+                0x02036768                kernel__peripherals__registers__control_register_address
+                0x02036788                Segment_1_Base
+                0x020367a8                kernel__peripherals__registers__uart_status_register_address
+                0x02036774                kernel__peripherals__registers__general_purpose_timer_counter_address
+                0x020367cc                kernel__peripherals__registers__interrupt_mask
+                0x020367a4                kernel__peripherals__registers__uart_channel_b_rx_tx_register_address
+                0x020367c0                kernel__peripherals__registers__general_purpose_timer_scaler
+                0x020367c4                kernel__peripherals__registers__timer_control
+                0x0203678c                Segment_2_Base
+                0x020367bc                kernel__peripherals__registers__real_time_clock_scaler
+                0x02036780                kernel__peripherals__registers__timer_control_register_address
+                0x020367b8                kernel__peripherals__registers__general_purpose_timer_counter
+                0x02036790                Segment_1_End
+                0x02036794                Segment_2_End
+                0x0203676c                kernel__peripherals__registers__test_control_register_address
+                0x020367dc                kernel__peripherals__registers__uart_channel_b
+                0x02036770                kernel__peripherals__registers__real_time_clock_counter_address
+                0x02036778                kernel__peripherals__registers__real_time_clock_scaler_address
+                0x020367ac                kernel__peripherals__registers__control
+ .data          0x020367e0       0x70 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-peripherals.o)
+                0x02036820                kernel__peripherals__masked_hardware_errors
+                0x020367e0                kernel__peripherals_E
+                0x020367fc                kernel__peripherals__external_interrupt_2
+                0x020367e4                kernel__peripherals__clock_freq_hz
+                0x02036838                kernel__peripherals__uart_stop_bitsT
+                0x02036824                kernel__peripherals__access_protection_segment_idT
+                0x0203681c                kernel__peripherals__external_interrupt_0
+                0x02036810                kernel__peripherals__uart_b_ready
+                0x02036848                kernel__peripherals__periodic_scaler
+                0x02036818                kernel__peripherals__external_interrupt_1
+                0x0203684c                kernel__peripherals__periodic_count
+                0x02036800                kernel__peripherals__dma_time_out
+                0x02036814                kernel__peripherals__uart_a_ready
+                0x020367e8                kernel__peripherals__watch_dog_time_out
+                0x020367f4                kernel__peripherals__general_purpose_timer
+                0x0203682c                kernel__peripherals__uart_parityT
+                0x02036840                kernel__peripherals__uart_channelT
+                0x020367f0                kernel__peripherals__real_time_clock
+                0x020367ec                kernel__peripherals__external_interrupt_4
+                0x020367f8                kernel__peripherals__external_interrupt_3
+                0x02036804                kernel__peripherals__dma_access_error
+                0x02036808                kernel__peripherals__uart_error
+                0x0203680c                kernel__peripherals__correctable_error_in_memory
+ .data          0x02036850        0x1 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(kernel-serial_output.o)
+                0x02036850                kernel__serial_output_E
+ *fill*         0x02036851        0x3
+ .data          0x02036854      0x428 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(install_handler.o)
+                0x02036c74                Coming_Task_Buffer
+                0x02036c68                Context_Switch_Necessary
+                0x02036c6c                Current_Task_Buffer
+                0x02036c70                Coming_Task_Id
+                0x02036c64                ISR_Nest_Level
+                0x02036c78                FP_Save_Pending
+ *fill*         0x02036c7c        0x4
+ .data          0x02036c80       0x15 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-except.o)
+                0x02036c90                ada__exceptions__counter
+                0x02036c80                ada__exceptions__null_loc
+                0x02036c84                ada__exceptions__null_id
+                0x02036c88                ada__exceptions__subprogram_descriptors
+ *fill*         0x02036c95        0x3
+ .data          0x02036c98       0x79 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-filico.o)
+                0x02036cdc                ada__finalization__list_controller__list_controllerF
+                0x02036ce0                ada__finalization__list_controller__list_controllerE
+                0x02036ca0                ada__finalization__list_controller__simple_list_controllerE
+                0x02036c98                ada__finalization__list_controller__simple_list_controllerP
+                0x02036c9c                ada__finalization__list_controller__simple_list_controllerF
+                0x02036cd8                ada__finalization__list_controller__list_controllerP
+ *fill*         0x02036d11        0x7
+ .data          0x02036d18       0x54 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-finali.o)
+                0x02036d40                ada__finalization__limited_controlledF
+                0x02036d3c                ada__finalization__limited_controlledP
+                0x02036d48                ada__finalization__limited_controlledE
+                0x02036d1c                ada__finalization__controlledF
+                0x02036d18                ada__finalization__controlledP
+                0x02036d20                ada__finalization__controlledE
+ *fill*         0x02036d6c        0x4
+ .data          0x02036d70      0x1ac /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-ioexce.o)
+                0x02036e9c                ada__io_exceptions__end_error
+                0x02036eb0                ada__io_exceptions__data_errorE
+                0x02036ed0                ada__io_exceptions__data_error
+                0x02036e48                ada__io_exceptions__device_errorE
+                0x02036d90                ada__io_exceptions__status_error
+                0x02036e68                ada__io_exceptions__device_error
+                0x02036da8                ada__io_exceptions__mode_errorE
+                0x02036e18                ada__io_exceptions__use_errorE
+                0x02036ee8                ada__io_exceptions__layout_errorE
+                0x02036dc8                ada__io_exceptions__mode_error
+                0x02036de0                ada__io_exceptions__name_errorE
+                0x02036e80                ada__io_exceptions__end_errorE
+                0x02036e34                ada__io_exceptions__use_error
+                0x02036e00                ada__io_exceptions__name_error
+                0x02036f08                ada__io_exceptions__layout_error
+                0x02036d70                ada__io_exceptions__status_errorE
+ *fill*         0x02036f1c        0x4
+ .data          0x02036f20       0x30 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-numeri.o)
+                0x02036f20                ada__numerics__argument_errorE
+                0x02036f3c                ada__numerics__argument_error
+ .data          0x02036f50       0x25 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-stream.o)
+                0x02036f54                ada__streams__root_stream_typeF
+                0x02036f58                ada__streams__root_stream_typeE
+                0x02036f50                ada__streams__root_stream_typeP
+ *fill*         0x02036f75        0x3
+ .data          0x02036f78       0x49 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-tags.o)
+                0x02036fa4                ada__tags__dt_entry_size
+                0x02036fbc                ada__tags__external_tag_htable__iterator_ptrXn
+                0x02036fa8                ada__tags__tsd_prologue_size
+                0x02036f8c                ada__tags__tag_error
+                0x02036fa0                ada__tags__dt_prologue_size
+                0x02036fb0                ada__tags__external_tag_htable__null_ptrXn
+                0x02036fc0                ada__tags__external_tag_htable__iterator_startedXn
+                0x02036fac                ada__tags__tsd_entry_size
+                0x02036fb4                ada__tags__wide_booleanT
+                0x02036f78                ada__tags__tag_errorE
+ *fill*         0x02036fc1        0x7
+ .data          0x02036fc8       0x27 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(g-except.o)
+                0x02036fd0                gnat__exceptions__exception_typeE
+                0x02036fc8                gnat__exceptions__exception_typeP
+                0x02036fcc                gnat__exceptions__exception_typeF
+ *fill*         0x02036fef        0x1
+ .data          0x02036ff0       0x3c /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(i-c.o)
+                0x02036ff0                interfaces__c__nul
+                0x02037018                interfaces__c__terminator_error
+                0x02036ff2                interfaces__c__wide_nul
+                0x02036ff8                interfaces__c__terminator_errorE
+ .data          0x0203702c        0xc /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-except.o)
+                0x0203702c                system__exceptions__others_id
+                0x02037030                system__exceptions__all_others_id
+                0x02037034                system__exceptions__no_info
+ .data          0x02037038        0x9 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-exctab.o)
+                0x0203703c                system__exception_table__exception_htable__iterator_ptrXn
+                0x02037038                system__exception_table__exception_htable__null_ptrXn
+                0x02037040                system__exception_table__exception_htable__iterator_startedXn
+ *fill*         0x02037041        0x3
+ .data          0x02037044       0x14 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-fatflt.o)
+                0x02037044                system__fat_flt__fat_float__float_radix
+                0x02037054                system__fat_flt__fat_float__invrad
+                0x0203704c                system__fat_flt__fat_float__radix_to_m_minus_1
+                0x02037050                system__fat_flt__fat_float__rad
+                0x02037048                system__fat_flt__fat_float__float_radix_inv
+ .data          0x02037058       0x8d /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-finimp.o)
+                0x020370b0                system__finalization_implementation__record_controllerE
+                0x0203705c                system__finalization_implementation__limited_record_controllerP
+                0x02037060                system__finalization_implementation__limited_record_controllerF
+                0x020370ac                system__finalization_implementation__record_controllerF
+                0x02037068                system__finalization_implementation__limited_record_controllerE
+                0x02037058                system__finalization_implementation__global_final_list
+                0x020370a8                system__finalization_implementation__record_controllerP
+ *fill*         0x020370e5        0x3
+ .data          0x020370e8       0x69 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-finroo.o)
+                0x020370f0                system__finalization_root__empty_root_controlledE
+                0x020370e8                system__finalization_root__empty_root_controlledP
+                0x020370ec                system__finalization_root__empty_root_controlledF
+                0x02037120                system__finalization_root__root_controlledP
+                0x02037128                system__finalization_root__root_controlledE
+                0x02037124                system__finalization_root__root_controlledF
+ *fill*         0x02037151        0x3
+ .data          0x02037154        0xf /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-parame.o)
+                0x02037154                system__parameters__unspecified_size
+                0x02037161                system__parameters__stack_grows_down
+                0x02037160                system__parameters__sec_stack_dynamic
+                0x02037162                system__parameters__garbage_collected
+                0x02037158                system__parameters__dynamic
+                0x0203715c                system__parameters__sec_stack_ratio
+ .data          0x02037163        0x1 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-secsta.o)
+                0x02037163                system__secondary_stack__ss_ratio_dynamic
+ .data          0x02037164        0xc /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-stache.o)
+                0x02037168                system__stack_checking__null_stack
+                0x02037164                system__stack_checking__multi_processor
+                0x0203716c                _gnat_stack_cache
+ .data          0x02037170       0xcc /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-stalib.o)
+                0x02037170                system__standard_library__program_error_name
+                0x020371b0                system__standard_library__numeric_error_name
+                0x020371e8                program_error
+                0x02037238                system__standard_library__local_partition_id
+                0x02037210                tasking_error
+                0x02037224                _abort_signal
+                0x020371a0                system__standard_library__abort_signal_name
+                0x020371d4                numeric_error
+                0x02037180                system__standard_library__storage_error_name
+                0x02037190                system__standard_library__tasking_error_name
+                0x020371c0                constraint_error
+                0x020371fc                storage_error
+ .data          0x0203723c       0x5c /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-soflin.o)
+                0x02037248                system__soft_links__update_exception
+                0x02037284                system__soft_links__enter_master
+                0x0203723c                system__soft_links__abort_defer
+                0x0203726c                system__soft_links__set_machine_state_addr
+                0x02037258                system__soft_links__get_jmpbuf_address
+                0x0203725c                system__soft_links__set_jmpbuf_address
+                0x02037294                system__soft_links__task_wrapper_address
+                0x0203724c                system__soft_links__check_abort_status
+                0x02037278                system__soft_links__get_current_excep
+                0x02037290                system__soft_links__timed_delay
+                0x02037244                system__soft_links__abort_handler
+                0x02037260                system__soft_links__get_sec_stack_addr
+                0x02037240                system__soft_links__abort_undefer
+                0x02037268                system__soft_links__get_machine_state_addr
+                0x0203727c                system__soft_links__get_stack_info
+                0x02037254                system__soft_links__unlock_task
+                0x02037264                system__soft_links__set_sec_stack_addr
+                0x0203728c                system__soft_links__clock
+                0x02037280                system__soft_links__current_master
+                0x02037288                system__soft_links__complete_master
+                0x02037270                system__soft_links__get_exc_stack_addr
+                0x02037250                system__soft_links__lock_task
+                0x02037274                system__soft_links__set_exc_stack_addr
+ .data          0x02037298        0xc /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-argv.o)
+                0x02037298                gnat_argc
+                0x020372a0                gnat_envp
+                0x0203729c                gnat_argv
+ .data          0x020372a4        0x4 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-exit.o)
+                0x020372a4                gnat_exit_status
+ .data          0x020372a8       0x18 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-init.o)
+                0x020372b0                __gl_wc_encoding
+                0x020372b8                __gl_unreserve_all_interrupts
+                0x020372bc                __gl_exception_tracebacks
+                0x020372a8                __gl_main_priority
+                0x020372b4                __gl_adafinal_ptr
+                0x020372b1                __gl_locking_policy
+                0x020372b3                __gl_task_dispatching_policy
+                0x020372b2                __gl_queuing_policy
+                0x020372ac                __gl_time_slice_val
+ .data          0x020372c0       0x28 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(s-fatllf.o)
+                0x020372d0                system__fat_llf__fat_long_long_float__radix_to_m_minus_1
+                0x020372c0                system__fat_llf__fat_long_long_float__float_radix
+                0x020372c8                system__fat_llf__fat_long_long_float__float_radix_inv
+                0x020372e0                system__fat_llf__fat_long_long_float__invrad
+                0x020372d8                system__fat_llf__fat_long_long_float__rad
+ .data          0x020372e8        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnat.a(a-adaint.o)
+                0x020372e8                Dir_Separator
+                0x020372ec                _gnat_library_template
+ .data          0x020372f0      0x2f0 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(impure.o)
+                0x020375dc                _impure_ptr
+ .data          0x020375e0      0x444 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(mallocr.o)
+                0x020379ec                __malloc_top_pad
+                0x020379f4                __malloc_max_sbrked_mem
+                0x020379f0                __malloc_sbrk_base
+                0x020379fc                __malloc_current_mallinfo
+                0x020375e0                __malloc_av_
+                0x020379f8                __malloc_max_total_mem
+                0x020379e8                __malloc_trim_threshold
+ .data          0x02037a24        0x8 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(environ.o)
+                0x02037a28                environ
+ *fill*         0x02037a2c        0x4
+ .data          0x02037a30       0x18 /usr/local/openravenscar/sparc-ork-elf/lib/libc.a(locale.o)
+                0x02037a30                __mb_cur_max
+ .data          0x02037a48        0x4 /usr/local/openravenscar/sparc-ork-elf/lib/libork.a(sbrk.o)
+ .data          0x02037a4c        0x8 /usr/local/openravenscar/sparc-ork-elf/lib/libork.a(uart.o)
+                0x02037a4c                uart_status
+                0x02037a50                uart_channel_a
+                0x02037a54                data_end=.
 
-.bss            0x02037a48   0x1d70bc
-                0x02037a48                bss_start=.
+.bss            0x02037a58   0x1d70ac
+                0x02037a58                bss_start=.
  *(.bss)
- *fill*         0x02037a48        0x8
- .bss           0x02037a50     0x1680 ./devicesfss_v1.o
- *fill*         0x020390d0       0x30
+ *fill*         0x02037a58        0x8
+ .bss           0x02037a60     0x1680 ./devicesfss_v1.o
+ *fill*         0x020390e0       0x20
  .bss           0x02039100        0x8 ./tools.o
  *fill*         0x02039108        0x8
  .bss           0x02039110        0x8 /usr/local/openravenscar/lib/gcc-lib/sparc-ork-elf/2.8.1/adalib/libgnarl.a(s-tarest.o)
