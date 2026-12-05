@@ -25,7 +25,7 @@ package body task_Mode is
             -- Fin de la tarea
             Fin_CPU := Clock;
             Tiempo_CPU := Fin_CPU - Inicio_CPU;
-            Print_a_String("Display transcurrido (ms): ");
+            Print_a_String("Mode transcurrido (ms): ");
             Print_an_Integer(Integer(To_Duration(Tiempo_CPU) * 1000));
 
             Finish_Activity ("Task_Mode Ended");
@@ -33,3 +33,4 @@ package body task_Mode is
     end Task_Mode;
 
 end task_mode;
+

@@ -119,7 +119,7 @@ Package body Pkg_Task_Position_Altitude is
             -- Fin de la tarea
             Fin_CPU := Clock;
             Tiempo_CPU := Fin_CPU - Inicio_CPU;
-            Print_a_String("Display transcurrido (ms): ");
+            Print_a_String("Position_Altitudess transcurrido (ms): ");
             Print_an_Integer(Integer(To_Duration(Tiempo_CPU) * 1000));
             
             Finish_Activity ("Task_Position_Altitude Ended");   
